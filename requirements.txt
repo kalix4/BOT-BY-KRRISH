@@ -1,0 +1,15 @@
+pyrogram==2.0.106
+tgcrypto==1.2.5
+python-telegram-bot==20.7
+aiohttp==3.9.1
+beautifulsoup4==4.12.2
+Pillow==10.1.0
+requests==2.31.0
+redis==5.0.1
+psycopg2-binary==2.9.9
+feedparser==6.0.10
+filesplit==2.2.3
+mega.py==1.0.8
+hachoir==3.2.0
+numpy==1.24.3
+python-dotenv==1.0.0
